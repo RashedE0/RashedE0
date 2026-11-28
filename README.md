@@ -3,11 +3,15 @@
 <p align="center"><strong>AI Engineering · Full-Stack Development</strong></p>
 
 <p align="center">
-  Computer Engineering Graduate &nbsp;·&nbsp; Abu Dhabi, UAE
+  Computer Engineering Graduate &nbsp;·&nbsp; Abu Dhabi and Dubai, UAE
   <br>
   <a href="https://www.linkedin.com/in/rashed-al-mousa-2a0814258/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/RashedE0?tab=repositories">Repositories</a>
+</p>
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=RashedE0&amp;label=Profile+Views&amp;color=2563eb&amp;style=flat-square">
 </p>
 
 ---
@@ -38,7 +42,9 @@ An n8n prototype that reads records from Google Sheets, sends a personalized ema
 
 `n8n` · `Google Sheets` · `Gmail`
 
-## Technical Toolkit
+## Tech Stack
+
+[![Python, FastAPI, C#, .NET, Git, Linux, JavaScript, HTML, CSS, React, Flutter, and Postman](https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,git,linux,js,html,css,react,flutter,postman&perline=6)](https://skillicons.dev)
 
 | Area | Tools and concepts |
 | --- | --- |
